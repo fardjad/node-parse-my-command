@@ -1,6 +1,6 @@
 {
   "name": "parse-my-command",
-  "version": "0.5.61",
+  "version": "0.5.62",
   "description": "Parse argv with Commander.js without executing the command",
   "keywords": [
     "parser",
